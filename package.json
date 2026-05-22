@@ -1,0 +1,25 @@
+{
+  "name": "prisma",
+  "version": "1.0.0",
+  "description": "Este repositório é um estudo sobre o Prisma ORM. Escolhi esse ORM por considerá-lo uma boa opção para meu projeto. A decisão foi baseada nos principais benefícios destacados pela documentação oficial:",
+  "homepage": "https://github.com/Dev-Gabriel-Silva/Prisma#readme",
+  "bugs": {
+    "url": "https://github.com/Dev-Gabriel-Silva/Prisma/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dev-Gabriel-Silva/Prisma.git"
+  },
+  "license": "ISC",
+  "author": "Gabriel da Silva",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+  }
+}
